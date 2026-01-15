@@ -6,7 +6,10 @@ using System.Threading.Tasks;
 
 namespace HRManagementSystem.Domain.Entities
 {
-    internal class Job
+    public class Job : BaseEntity
     {
+        public string Title { get; set; }
+        public double MinSalery { get; set; }
+        public double MaxSalery { get; set; }
     }
 }

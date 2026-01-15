@@ -1,4 +1,10 @@
 
+using System.Diagnostics;
+using HRManagementSystem.Application.Interfaces;
+using HRManagementSystem.Infrastructure.Data;
+using HRManagementSystem.Infrastructure.Repositories;
+using Microsoft.EntityFrameworkCore;
+
 namespace HRManagementSystem
 {
     public class Program
@@ -6,7 +12,18 @@ namespace HRManagementSystem
         public static void Main(string[] args)
         {
             var builder = WebApplication.CreateBuilder(args);
-
+            //============ Register DB=============
+            builder.Services.AddDbContext<Context>(option =>
+            {
+                option.UseSqlServer(builder.Configuration.GetConnectionString("CS"))
+                .UseQueryTrackingBehavior(QueryTrackingBehavior.NoTracking)
+                .LogTo(log => Debug.WriteLine(log), LogLevel.Information)
+                .EnableSensitiveDataLogging(true);
+            });
+            //====================================
+            //============ Register repository for  Models ========
+            builder.Services.AddScoped(typeof(IGeneralRepository<>),typeof(GeneralRepository<>));
+            //===================================
             // Add services to the container.
 
             builder.Services.AddControllers();

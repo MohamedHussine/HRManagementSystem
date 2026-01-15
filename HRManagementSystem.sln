@@ -3,7 +3,15 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.36804.6 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HRManagementSystem", "HRManagementSystem\HRManagementSystem.csproj", "{D5752DD9-914F-473B-9AB5-67EF6456FC30}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HRManagementSystem.API", "HRManagementSystem\HRManagementSystem.API.csproj", "{D5752DD9-914F-473B-9AB5-67EF6456FC30}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HRManagementSystem.Application", "HRManagementSystem.Application\HRManagementSystem.Application.csproj", "{27CE2614-4595-4D09-907C-710F2E742ACC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HRManagementSystem.Domain", "HRManagementSystem.Domain\HRManagementSystem.Domain.csproj", "{D4A27EAC-3796-4ACE-BA4A-51C3B551A231}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HRManagementSystem.Infrastructure", "HRManagementSystem.Infrastructure\HRManagementSystem.Infrastructure.csproj", "{D740E135-6D61-4391-85A1-D66CC7085A88}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HRManagementSystem.Shared", "HRManagementSystem.Shared\HRManagementSystem.Shared.csproj", "{505EC864-C995-4FC9-B9B9-6BECB1BF8300}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +23,22 @@ Global
 		{D5752DD9-914F-473B-9AB5-67EF6456FC30}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D5752DD9-914F-473B-9AB5-67EF6456FC30}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D5752DD9-914F-473B-9AB5-67EF6456FC30}.Release|Any CPU.Build.0 = Release|Any CPU
+		{27CE2614-4595-4D09-907C-710F2E742ACC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{27CE2614-4595-4D09-907C-710F2E742ACC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{27CE2614-4595-4D09-907C-710F2E742ACC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{27CE2614-4595-4D09-907C-710F2E742ACC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D4A27EAC-3796-4ACE-BA4A-51C3B551A231}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D4A27EAC-3796-4ACE-BA4A-51C3B551A231}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D4A27EAC-3796-4ACE-BA4A-51C3B551A231}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D4A27EAC-3796-4ACE-BA4A-51C3B551A231}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D740E135-6D61-4391-85A1-D66CC7085A88}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D740E135-6D61-4391-85A1-D66CC7085A88}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D740E135-6D61-4391-85A1-D66CC7085A88}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D740E135-6D61-4391-85A1-D66CC7085A88}.Release|Any CPU.Build.0 = Release|Any CPU
+		{505EC864-C995-4FC9-B9B9-6BECB1BF8300}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{505EC864-C995-4FC9-B9B9-6BECB1BF8300}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{505EC864-C995-4FC9-B9B9-6BECB1BF8300}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{505EC864-C995-4FC9-B9B9-6BECB1BF8300}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

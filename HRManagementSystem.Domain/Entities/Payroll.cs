@@ -9,10 +9,11 @@ namespace HRManagementSystem.Domain.Entities
     public class Payroll : BaseEntity
     {
         public int EmployeeId { get; set; }
-        public double BasicSalary { get; set; }
-        public double Allowances { get; set; }
-        public double Deductions { get; set; }
-        public double NetSalary { get; set; }
+        public decimal BasicSalary { get; set; }
+        public decimal Allowances { get; set; }
+        public decimal Deductions { get; set; }
+        public decimal NetSalary { get; set; }
         public DateTime PaymentDate { get; set; }
+        public virtual Employee Employee { get; set; }
     }
 }

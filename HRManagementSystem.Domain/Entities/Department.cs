@@ -6,7 +6,10 @@ using System.Threading.Tasks;
 
 namespace HRManagementSystem.Domain.Entities
 {
-    internal class Department
+    public class Department :BaseEntity
     {
+        public string Name { get; set; }
+        public int ManagerId { get; set; }
+        public virtual ICollection<Employee> Employees { get; set; }
     }
 }
