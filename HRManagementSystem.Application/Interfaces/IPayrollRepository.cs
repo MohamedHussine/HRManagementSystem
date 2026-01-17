@@ -3,10 +3,12 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using HRManagementSystem.Domain.Entities;
 
 namespace HRManagementSystem.Application.Interfaces
 {
-    internal interface IPayrollRepository
+    public interface IPayrollRepository:IGeneralRepository<Payroll>
     {
+        
     }
 }

@@ -9,11 +9,11 @@ namespace HRManagementSystem.Application.Interfaces
     public interface IGeneralRepository<T>
     {
         public IQueryable<T> GetAll();
-        public T GetById(int id);
-        public T GetByIdWithTracking(int id);
-        public void Delete(int id);
-        public void Add(T entity);
-        public void Update(T entity);
-        public bool IsExist(int id);
+        public Task<T> GetById(int id);
+        public Task<T> GetByIdWithTracking(int id);
+        public Task Delete(int id);
+        public  Task Add(T entity);
+        public Task Update(T entity);
+        public Task<bool> IsExist(int id);
     }
 }
