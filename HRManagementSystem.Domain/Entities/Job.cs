@@ -9,7 +9,7 @@ namespace HRManagementSystem.Domain.Entities
     public class Job : BaseEntity
     {
         public string Title { get; set; }
-        public double MinSalery { get; set; }
-        public double MaxSalery { get; set; }
+        public decimal MinSalery { get; set; }
+        public decimal MaxSalery { get; set; }
     }
 }

@@ -13,7 +13,17 @@ namespace HRManagementSystem.Infrastructure.Configurations
     {
         public void Configure(EntityTypeBuilder<LeaveRequest> builder)
         {
-            throw new NotImplementedException();
+            builder.ToTable("LeaveRequests");
+            builder.Property(le => le.Status).HasMaxLength(20).IsRequired();
+
+            //Relationships
+            builder.HasOne(le => le.LeaveType)
+                .WithMany()
+                .HasForeignKey(le => le.LeaveTypeId);
+            //Seeding data
+            builder.HasData(
+            new LeaveRequest { Id = 1, EmployeeId = 3, LeaveTypeId = 1, StartDate = DateTime.Now.AddDays(5), EndDate = DateTime.Now.AddDays(10), Status = "Pending" }
+             );
         }
     }
 }

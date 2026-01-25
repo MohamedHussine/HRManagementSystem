@@ -24,6 +24,8 @@ namespace HRManagementSystem
             //============ Register repository for  Models ========
             builder.Services.AddScoped(typeof(IGeneralRepository<>),typeof(GeneralRepository<>));
             //===================================
+            //==================Using Automapper =======
+            
             // Add services to the container.
 
             builder.Services.AddControllers();
