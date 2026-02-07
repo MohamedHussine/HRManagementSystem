@@ -9,7 +9,7 @@ using HRManagementSystem.Infrastructure.Data;
 
 namespace HRManagementSystem.Infrastructure.Repositories
 {
-    public class EmployeeRepository :GeneralRepository<Employee>
+    public class EmployeeRepository :GeneralRepository<Employee>, IEmployeeRepository
     {
         public EmployeeRepository(Context context) : base(context)
         {
